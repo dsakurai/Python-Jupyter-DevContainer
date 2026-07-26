@@ -1,1 +1,1 @@
-A minimalist template for using sympy on DevContainer with uv.
+A minimalist template for using Python and Jupyter on DevContainer with uv.
